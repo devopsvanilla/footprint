@@ -1,0 +1,15 @@
+name: footprint_geometry
+description: Motor de geometria 2D do FootPrint (Dart puro, sem Flutter).
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.11.0
+
+# Sem dependências de runtime de propósito: este pacote é Dart puro.
+# Ver AGENTS.md (seção 2.3) e a skill flutter-oss-guard antes de adicionar algo.
+
+dev_dependencies:
+  lints: ^6.1.0
+  test: ^1.30.0

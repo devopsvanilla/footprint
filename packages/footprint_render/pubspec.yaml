@@ -1,0 +1,19 @@
+name: footprint_render
+description: Modelo de cena vetorial e CustomPainter da planta do FootPrint.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: ^3.11.0
+  flutter: ">=3.44.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  footprint_geometry: any
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter

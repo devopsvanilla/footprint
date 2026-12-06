@@ -1,0 +1,46 @@
+# Dart / Flutter
+.dart_tool/
+.packages
+build/
+coverage/
+*.iml
+.flutter-plugins
+.flutter-plugins-dependencies
+**/doc/api/
+
+# Gerados
+*.g.dart
+*.freezed.dart
+
+# Android
+**/android/.gradle/
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/android/key.properties
+*.jks
+*.keystore
+
+# iOS
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Runner/GeneratedPluginRegistrant.*
+xcuserdata/
+
+# Editores e SO
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.DS_Store
+
+# Claude Code (config local do usuário)
+.claude/settings.local.json
+
+# Sessões reais de captura (podem conter localização) — só fixtures anonimizadas entram
+*.footprint.jsonl
+!**/test/fixtures/*.footprint.jsonl
+
+# JFrog Boost (metadados de sessão locais)
+.boost/
